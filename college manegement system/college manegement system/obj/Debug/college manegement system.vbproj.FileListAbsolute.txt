@@ -1,0 +1,12 @@
+D:\visual studio program\college manegement system\college manegement system\bin\Debug\college manegement system.exe.config
+D:\visual studio program\college manegement system\college manegement system\bin\Debug\college manegement system.exe
+D:\visual studio program\college manegement system\college manegement system\bin\Debug\college manegement system.pdb
+D:\visual studio program\college manegement system\college manegement system\bin\Debug\college manegement system.xml
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college manegement system.vbproj.AssemblyReference.cache
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college_manegement_system.Form1.resources
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college_manegement_system.Resources.resources
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college manegement system.vbproj.GenerateResource.cache
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college manegement system.vbproj.CoreCompileInputs.cache
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college manegement system.exe
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college manegement system.xml
+D:\visual studio program\college manegement system\college manegement system\obj\Debug\college manegement system.pdb

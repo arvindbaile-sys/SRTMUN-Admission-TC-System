@@ -1,0 +1,13 @@
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition Form.vbproj.AssemblyReference.cache
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition_Form.Resources.resources
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition Form.vbproj.GenerateResource.cache
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition Form.vbproj.CoreCompileInputs.cache
+D:\visual studio program\Admition Form\Admition Form\bin\Debug\Admition Form.exe.config
+D:\visual studio program\Admition Form\Admition Form\bin\Debug\Admition Form.exe
+D:\visual studio program\Admition Form\Admition Form\bin\Debug\Admition Form.pdb
+D:\visual studio program\Admition Form\Admition Form\bin\Debug\Admition Form.xml
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition Form.exe
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition Form.xml
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition Form.pdb
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition_Form.Admision_Form.resources
+D:\visual studio program\Admition Form\Admition Form\obj\Debug\Admition_Form.Generate_TC.resources

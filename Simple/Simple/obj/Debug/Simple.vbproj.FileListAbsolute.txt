@@ -1,0 +1,12 @@
+D:\visual studio program\Simple\Simple\bin\Debug\Simple.exe.config
+D:\visual studio program\Simple\Simple\bin\Debug\Simple.exe
+D:\visual studio program\Simple\Simple\bin\Debug\Simple.pdb
+D:\visual studio program\Simple\Simple\bin\Debug\Simple.xml
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.vbproj.AssemblyReference.cache
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.Form1.resources
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.Resources.resources
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.vbproj.GenerateResource.cache
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.vbproj.CoreCompileInputs.cache
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.exe
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.xml
+D:\visual studio program\Simple\Simple\obj\Debug\Simple.pdb
