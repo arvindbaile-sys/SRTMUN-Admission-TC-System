@@ -26,13 +26,50 @@
 
 ## 🖼️ Screenshots (examples)
 
-| Splash Screen | Login Page |
-|:---:|:---:|
-| ![Splash](Screenshot%202024-04-10%20152737.png) | ![Login](Screenshot%202024-04-10%20152856.png) |
+| Splash Screen |
+|:---:|
+| <img width="548" height="412" alt="Screenshot 2024-04-10 152737" src="https://github.com/user-attachments/assets/0c3c2af0-6e83-4a10-9658-01746b250bae" />
+ 
 
-| Admission Form | TC Form |
-|:---:|:---:|
-| ![Admission](Screenshot%202024-04-10%20153151.png) | ![TC](Screenshot%202024-04-10%20153306.png) |
+| Login Page |
+|:---:|
+| <img width="891" height="580" alt="Screenshot 2024-04-10 152856" src="https://github.com/user-attachments/assets/5dff177e-5563-4f2e-9611-b36298c67d62" />
+ |
+
+| Admission Form | 
+|:---:|
+| <img width="1212" height="725" alt="Screenshot 2024-04-10 153151" src="https://github.com/user-attachments/assets/c4b4f126-783f-4a07-9d70-99345ed60b10" />
+ |
+
+| TC Form |
+|:---:|
+| <img width="1164" height="728" alt="Screenshot 2024-04-10 153306" src="https://github.com/user-attachments/assets/039f003c-90e7-4b77-937e-c01989c4496f" />
+ |
+
+| TC Generate Form |
+|:---:|
+| <img width="1165" height="726" alt="Screenshot 2024-04-10 153349" src="https://github.com/user-attachments/assets/ea474692-c77d-4018-8182-1fa041c99c3d" />
+
+|
+
+| Data Base Connect |
+|:---:|
+| <img width="476" height="312" alt="Screenshot 2024-04-10 154713" src="https://github.com/user-attachments/assets/14c0ceee-67a4-4987-85d8-f720a45ccd6d" />
+|
+
+| <img width="416" height="329" alt="Screenshot 2024-04-10 154819" src="https://github.com/user-attachments/assets/51b9d1d3-591c-49cf-aec3-45eca36db5b6" />
+
+|
+
+| <img width="412" height="329" alt="Screenshot 2024-04-10 154921" src="https://github.com/user-attachments/assets/7cd812c0-cbc2-4f97-ad8a-845e679d9d6a" />
+
+|
+
+| <img width="397" height="74" alt="Screenshot 2024-04-10 155010" src="https://github.com/user-attachments/assets/8334aca2-9d37-48e5-ac2e-4e46fe6d6d16" />
+
+|
+
+ 
 
 > Screenshots are included in the project folder.
 
@@ -91,16 +128,20 @@ CREATE TABLE student_record (
     Eligibility text,
     Addmission_Date date
 );
+```
+
 Table 2 – Login_Form
-sql
+```sql
 CREATE TABLE Login_Form (
     User_Id nvarchar(50),
     Password nvarchar(50)
 );
--- Insert a sample user
+```
+
+Insert a sample user
 INSERT INTO Login_Form VALUES ('admin', 'admin123');
 Table 3 – TC_Issued
-sql
+```sql
 CREATE TABLE TC_Issued (
     PR_No nchar(10),
     Student_Name varchar(50),
@@ -108,40 +149,46 @@ CREATE TABLE TC_Issued (
     Tc nvarchar(50),
     Date date
 );
+```
+
 Update connection string – In every .vb file (e.g., Login_Form.vb, Admision_Form.vb, TC_Form.vb, Admission_Form1.vb, TC.vb) change:
 
 vb.net
 "Data Source=ARVINDPC\ARVINDPC931026;Initial Catalog=Admition_Form;Integrated Security=True"
 ➡ Replace Data Source with your SQL Server name (e.g., localhost\SQLEXPRESS or .).
 
-🚀 How to Run
-Open Visual Studio.
+## 🚀 How to Run
 
-Open SPLASH_SCREEN.sln (or SPLASH_SCREEN.vbproj).
+Step 1 :- Open Visual Studio.
 
-In Solution Explorer, right-click on SPLASH_SCREEN project → Set as StartUp Project.
+Step 2 :- Open SPLASH_SCREEN.sln (or SPLASH_SCREEN.vbproj).
 
-Press F5 or click Start.
+Step 3 :- In Solution Explorer, right-click on SPLASH_SCREEN project → Set as StartUp Project.
 
-Login screen appears. Use default credentials: admin / admin123 (as inserted in the Login_Form table).
+Step 4 :- Press F5 or click Start.
 
-After successful login, the Choose_One form appears:
+Step 5 :- Login screen appears. Use default credentials: admin / admin123 (as inserted in the Login_Form table).
 
-Admission Form – for student admission.
+Step 6 :- After successful login, the Choose_One form appears:
 
-Go To Generate TC Form – for TC generation.
+Step 7 :- Admission Form – for student admission.
 
-Printing: In both forms, click Choose The Printer to select a printer, then Print to print or save as PDF. Printer settings are saved in App.config.
+Step 8 :- Go To Generate TC Form – for TC generation.
 
-❗ Common Errors & Solutions
+Step 9 :- Printing: In both forms, click Choose The Printer to select a printer, then Print to print or save as PDF. Printer settings are saved in App.config.
+
+## ❗ Common Errors & Solutions
+
 Error	Solution
 SqlException connection error	Ensure your SQL Server name is correct and the service is running.
 Login failed for user	Use Windows Authentication and grant your Windows user access to the database.
 Application doesn't start	Install .NET Framework 4.7.2.
 Landscape printing not working	Check that PrintDocument1.DefaultPageSettings.Landscape = True is set.
 Checkbox values not saved as "Yes"/"No"	Instead of changing the checkbox Text, directly pass "Yes" or "No" based on CheckBox.Checked in the SQL command.
-📁 Project Structure
-text
+
+## 📁 Project Structure
+
+```text
 SPLASH_SCREEN/
 ├─ Splash.vb /.Designer.vb          // Splash screen
 ├─ Login_Form.vb /.Designer.vb      // Login page
@@ -153,9 +200,12 @@ SPLASH_SCREEN/
 ├─ App.config                       // Settings (printer name)
 ├─ Resources/                       // All images (logos, screenshots)
 └─ My Project/                      // Project settings
+```
 Note: Simple, Admition Form, college manegement system are older or test projects. Only SPLASH_SCREEN is the main project.
 
-🧑‍💻 Developer Information
+
+## 🧑‍💻 Developer Information
+
 Developer: Baile Arvind M.
 
 Year: 2024
@@ -164,13 +214,16 @@ University: Swami Ramanand Teerth Marathwada University, Sub Campus Latur
 
 Purpose: Academic project – digital admission and TC management.
 
-🤝 Contributing
+
+## 🤝 Contributing
 This project is free to use. Feel free to open a Pull Request on GitHub for improvements.
 
-📜 License
+
+## 📜 License
 MIT License – use, modify, and share freely.
 
-✨ Credits
+
+## ✨ Credits
 Visual Studio Community Edition
 
 .NET Framework
@@ -179,7 +232,8 @@ SQL Server
 
 Thanks to all testers!
 
-🙏 Feedback is welcome. For any questions, open an issue on GitHub.
+
+## 🙏 Feedback is welcome. For any questions, open an issue on GitHub.
 
 text
 
